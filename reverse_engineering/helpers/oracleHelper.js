@@ -394,7 +394,7 @@ const selectEntities = (selectStatement, includeSystemCollection, schemaName) =>
 		stmt = `T.OWNER = '${schemaName}'`;
 	}
 	if (includeSystemCollection) {
-		return execute(`${selectStatement}${stmt ? ` WHERE ${stmt}` : ''}${ORDER_BY_OWNER_AND_NAME}`);
+		return execute(selectStatement + (stmt ? ' WHERE ' + stmt : '') + ORDER_BY_OWNER_AND_NAME);
 	} else {
 		return execute(
 			`${selectStatement} INNER JOIN ALL_USERS U ON T.OWNER = U.USERNAME WHERE U.ORACLE_MAINTAINED = 'N'${
