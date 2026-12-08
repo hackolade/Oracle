@@ -21,6 +21,7 @@ const { sortModifyKeyConstraints } = require('./sortModifyKeyConstraints');
 const { assignTemplates } = require('../../../utils/assignTemplates');
 const templates = require('../../../ddlProvider/templates');
 const { extractKeyConstraintOptions } = require('./extractKeyConstraintOptions');
+const { getExistingKeys } = require('../../../ddlProvider/ddlHelpers/keyHelper')(_.identity);
 
 const amountOfColumnsInRegularUniqueKey = 1;
 
@@ -117,14 +118,7 @@ const wasCompositeUniqueKeyChangedInTransitionFromRegularToComposite = collectio
  * @return {AlterKeyDto}
  * */
 const getCreateCompositeUniqueKeyDDLProviderConfig = (uniqueKey, entity) => {
-	const uniqueColumns = _.toPairs(entity.role.properties)
-		.filter(([name, jsonSchema]) =>
-			Boolean(uniqueKey.compositeUniqueKey?.find(keyDto => keyDto.keyId === jsonSchema.GUID)),
-		)
-		.map(([name, jsonSchema]) => ({
-			name,
-			isActivated: jsonSchema.isActivated,
-		}));
+	const uniqueColumns = getExistingKeys(uniqueKey.compositeUniqueKey, entity.role);
 
 	return {
 		constraintName: uniqueKey.constraintName,
