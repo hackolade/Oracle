@@ -82,6 +82,8 @@ module.exports = clean => {
 		});
 	};
 
+	const getExistingKeys = (keys, jsonSchema) => getKeys(keys, jsonSchema).filter(key => key.name);
+
 	const getCompositePrimaryKeys = jsonSchema => {
 		if (!Array.isArray(jsonSchema.primaryKey)) {
 			return [];
@@ -196,6 +198,7 @@ module.exports = clean => {
 		isInlineUnique,
 		isInlinePrimaryKey,
 		getKeys,
+		getExistingKeys,
 		getCompositeKeyConstraints,
 		getColumnConstraints,
 	};
