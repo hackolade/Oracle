@@ -20,6 +20,7 @@ const { sortModifyKeyConstraints } = require('./sortModifyKeyConstraints');
 const templates = require('../../../ddlProvider/templates');
 const { assignTemplates } = require('../../../utils/assignTemplates');
 const { extractKeyConstraintOptions } = require('./extractKeyConstraintOptions');
+const { getExistingKeys } = require('../../../ddlProvider/ddlHelpers/keyHelper')(_.identity);
 
 const amountOfColumnsInRegularPk = 1;
 
@@ -29,14 +30,7 @@ const amountOfColumnsInRegularPk = 1;
  * @return {AlterKeyDto}
  * */
 const getCreateCompositePKDDLProviderConfig = (primaryKey, entity) => {
-	const columns = _.toPairs(entity.role.properties)
-		.filter(([name, jsonSchema]) =>
-			Boolean(primaryKey.compositePrimaryKey?.find(keyDto => keyDto.keyId === jsonSchema.GUID)),
-		)
-		.map(([name, jsonSchema]) => ({
-			name,
-			isActivated: jsonSchema.isActivated,
-		}));
+	const columns = getExistingKeys(primaryKey.compositePrimaryKey, entity.role);
 
 	return {
 		constraintName: primaryKey.constraintName,
