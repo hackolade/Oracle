@@ -1353,11 +1353,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Defer clause",
 						"propertyKeyword": "deferClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -1365,18 +1367,21 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Rely option",
 						"propertyKeyword": "rely",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["", "RELY", "NORELY"]
 					},
 					{
 						"propertyName": "Validate option",
 						"propertyKeyword": "validate",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["", "VALIDATE", "NOVALIDATE"]
 					},
 					{
 						"propertyName": "Index clause",
 						"propertyKeyword": "indexClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -1384,6 +1389,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Exception clause",
 						"propertyKeyword": "exceptionClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -1557,11 +1563,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Defer clause",
 						"propertyKeyword": "deferClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -1569,18 +1577,21 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Rely option",
 						"propertyKeyword": "rely",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["", "RELY", "NORELY"]
 					},
 					{
 						"propertyName": "Validate option",
 						"propertyKeyword": "validate",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["", "VALIDATE", "NOVALIDATE"]
 					},
 					{
 						"propertyName": "Index clause",
 						"propertyKeyword": "indexClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -1588,6 +1599,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Exception clause",
 						"propertyKeyword": "exceptionClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -3302,11 +3314,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Defer clause",
 						"propertyKeyword": "deferClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -3314,18 +3328,21 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Rely option",
 						"propertyKeyword": "rely",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["", "RELY", "NORELY"]
 					},
 					{
 						"propertyName": "Validate option",
 						"propertyKeyword": "validate",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["", "VALIDATE", "NOVALIDATE"]
 					},
 					{
 						"propertyName": "Index clause",
 						"propertyKeyword": "indexClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -3333,6 +3350,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Exception clause",
 						"propertyKeyword": "exceptionClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -3506,11 +3524,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Defer clause",
 						"propertyKeyword": "deferClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -3518,18 +3538,21 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Rely option",
 						"propertyKeyword": "rely",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["", "RELY", "NORELY"]
 					},
 					{
 						"propertyName": "Validate option",
 						"propertyKeyword": "validate",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["", "VALIDATE", "NOVALIDATE"]
 					},
 					{
 						"propertyName": "Index clause",
 						"propertyKeyword": "indexClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -3537,6 +3560,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Exception clause",
 						"propertyKeyword": "exceptionClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -5303,11 +5327,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Defer clause",
 						"propertyKeyword": "deferClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -5315,18 +5341,21 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Rely option",
 						"propertyKeyword": "rely",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["", "RELY", "NORELY"]
 					},
 					{
 						"propertyName": "Validate option",
 						"propertyKeyword": "validate",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["", "VALIDATE", "NOVALIDATE"]
 					},
 					{
 						"propertyName": "Index clause",
 						"propertyKeyword": "indexClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -5334,6 +5363,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Exception clause",
 						"propertyKeyword": "exceptionClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -5507,11 +5537,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Defer clause",
 						"propertyKeyword": "deferClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -5519,18 +5551,21 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Rely option",
 						"propertyKeyword": "rely",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["", "RELY", "NORELY"]
 					},
 					{
 						"propertyName": "Validate option",
 						"propertyKeyword": "validate",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["", "VALIDATE", "NOVALIDATE"]
 					},
 					{
 						"propertyName": "Index clause",
 						"propertyKeyword": "indexClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -5538,6 +5573,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Exception clause",
 						"propertyKeyword": "exceptionClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -8992,11 +9028,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Defer clause",
 						"propertyKeyword": "deferClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -9004,18 +9042,21 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Rely option",
 						"propertyKeyword": "rely",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["", "RELY", "NORELY"]
 					},
 					{
 						"propertyName": "Validate option",
 						"propertyKeyword": "validate",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["", "VALIDATE", "NOVALIDATE"]
 					},
 					{
 						"propertyName": "Index clause",
 						"propertyKeyword": "indexClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -9023,6 +9064,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Exception clause",
 						"propertyKeyword": "exceptionClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -9196,11 +9238,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Defer clause",
 						"propertyKeyword": "deferClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -9208,18 +9252,21 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Rely option",
 						"propertyKeyword": "rely",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["", "RELY", "NORELY"]
 					},
 					{
 						"propertyName": "Validate option",
 						"propertyKeyword": "validate",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["", "VALIDATE", "NOVALIDATE"]
 					},
 					{
 						"propertyName": "Index clause",
 						"propertyKeyword": "indexClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -9227,6 +9274,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Exception clause",
 						"propertyKeyword": "exceptionClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -10378,11 +10426,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Defer clause",
 						"propertyKeyword": "deferClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -10390,18 +10440,21 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Rely option",
 						"propertyKeyword": "rely",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["", "RELY", "NORELY"]
 					},
 					{
 						"propertyName": "Validate option",
 						"propertyKeyword": "validate",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["", "VALIDATE", "NOVALIDATE"]
 					},
 					{
 						"propertyName": "Index clause",
 						"propertyKeyword": "indexClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -10409,6 +10462,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Exception clause",
 						"propertyKeyword": "exceptionClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -10582,11 +10636,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Defer clause",
 						"propertyKeyword": "deferClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -10594,18 +10650,21 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Rely option",
 						"propertyKeyword": "rely",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["", "RELY", "NORELY"]
 					},
 					{
 						"propertyName": "Validate option",
 						"propertyKeyword": "validate",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["", "VALIDATE", "NOVALIDATE"]
 					},
 					{
 						"propertyName": "Index clause",
 						"propertyKeyword": "indexClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -10613,6 +10672,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Exception clause",
 						"propertyKeyword": "exceptionClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -11737,11 +11797,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Defer clause",
 						"propertyKeyword": "deferClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -11749,18 +11811,21 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Rely option",
 						"propertyKeyword": "rely",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["", "RELY", "NORELY"]
 					},
 					{
 						"propertyName": "Validate option",
 						"propertyKeyword": "validate",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["", "VALIDATE", "NOVALIDATE"]
 					},
 					{
 						"propertyName": "Index clause",
 						"propertyKeyword": "indexClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -11768,6 +11833,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Exception clause",
 						"propertyKeyword": "exceptionClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -11941,11 +12007,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Defer clause",
 						"propertyKeyword": "deferClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -11953,18 +12021,21 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Rely option",
 						"propertyKeyword": "rely",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["", "RELY", "NORELY"]
 					},
 					{
 						"propertyName": "Validate option",
 						"propertyKeyword": "validate",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["", "VALIDATE", "NOVALIDATE"]
 					},
 					{
 						"propertyName": "Index clause",
 						"propertyKeyword": "indexClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
@@ -11972,6 +12043,7 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Exception clause",
 						"propertyKeyword": "exceptionClause",
+						"enableForReference": true,
 						"propertyType": "details",
 						"template": "textarea",
 						"markdown": false
